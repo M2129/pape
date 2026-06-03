@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GestionDesProduits_ODC</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon"><i class="fa-solid fa-basket-shopping"></i></div>
+      <div class="logo-text">GestionDesProduits_ODC</div>
+      <span class="badge">Méthodes de tableau · JS</span>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-title">Navigation</div>
+
+      <div class="nav-section">Parcourir</div>
+      <button class="nav-item active" onclick="show('forEach', this)">
+        📋 Tous les produits
+        <span class="method-tag">forEach</span>
+      </button>
+      <button class="nav-item" onclick="show('map', this)">
+        🏷️ Noms des produits
+        <span class="method-tag">map</span>
+      </button>
+      <button class="nav-item" onclick="show('filter', this)">
+        ✅ Disponibles / Rupture
+        <span class="method-tag">filter</span>
+      </button>
+      <button class="nav-item" onclick="show('reduce', this)">
+        💰 Valeur du stock
+        <span class="method-tag">reduce</span>
+      </button>
+      <button class="nav-item" onclick="show('someEvery', this)">
+        🔎 Vérifications
+        <span class="method-tag">some / every</span>
+      </button>
+      <button class="nav-item" onclick="show('sort', this)">
+        🔃 Trier les produits
+        <span class="method-tag">sort</span>
+      </button>
+
+      <div class="nav-sep"></div>
+      <div class="nav-section">Interactif</div>
+
+      <button class="nav-item interactive" onclick="show('find', this)">
+        🔍 Chercher par ID
+        <span class="method-tag green">find</span>
+      </button>
+      <button class="nav-item interactive" onclick="show('findIndex', this)">
+        📌 Trouver l'index
+        <span class="method-tag green">findIndex</span>
+      </button>
+      <button class="nav-item interactive" onclick="show('push', this)">
+        ➕ Ajouter un produit
+        <span class="method-tag green">push</span>
+      </button>
+      <button class="nav-item interactive" onclick="show('splice', this)">
+        ✂️ Supprimer un produit
+        <span class="method-tag green">splice</span>
+      </button>
+    </aside>
+
+    <!-- MAIN -->
+    <main id="main-content"></main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
